@@ -23,7 +23,7 @@ def g2(x, y):
 X_AWAL = 1.5
 Y_AWAL = 3.5
 TOLERANSI = 0.000001
-MAKS_ITERASI = 100
+MAKS_ITERASI = 10
 
 
 def jalankan_jacobi(x_k, y_k, tol, max_iter):
